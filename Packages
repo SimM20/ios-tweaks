@@ -1,0 +1,16 @@
+Package: com.simon.airpodsbtfix
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: Simon
+Installed-Size: 88
+Depends: ellekit
+Filename: debs/com.simon.airpodsbtfix_0.1.0_iphoneos-arm64.deb
+Size: 2964
+MD5sum: f9548dc57763d8dd3d2ede9e22b28abe
+SHA1: 11f9d9c0068ad1b8383aaa59eecd7820c27f2f68
+SHA256: e9110a1ce890e2f09b7c55527b2925e58510b55fd9a9bd1e9c39b205e868e246
+Section: Tweaks
+Description: Protege a bluetoothd de la corrupcion de memoria que provocan los AirPods modernos en iOS 12, evitando que el Bluetooth se apague solo.
+Author: Simon
+Name: AirPods BT Crash Fix
+
