@@ -1,13 +1,13 @@
 Package: com.simon.airpodsbtfix
-Version: 0.5.0
+Version: 0.6.0
 Architecture: iphoneos-arm
 Maintainer: Simon
 Installed-Size: 88
-Filename: debs/com.simon.airpodsbtfix_0.5.0_iphoneos-arm.deb
-Size: 2848
-MD5sum: 8b5a0f1b6f8ee6f15ed984523621ecee
-SHA1: 12f1e5f94ce6044933c9524f8be700b1062cf361
-SHA256: c93ef064f5ae1836320ec695a0c692400afe38f5cc9d41b626a97a0692b7907a
+Filename: debs/com.simon.airpodsbtfix_0.6.0_iphoneos-arm.deb
+Size: 3658
+MD5sum: e6e1e47e86724284b8004851ec446239
+SHA1: e8f5039d83b58559276c0ab5cf9e1bcdae9daae3
+SHA256: ff774a70eb73524beaa2e46821d40be5470e7afc6a5d10fe274c03801086dadb
 Section: Tweaks
 Description: Protege a bluetoothd de la corrupcion de memoria que provocan los AirPods modernos en iOS 12, evitando que el Bluetooth se apague solo.
 Author: Simon
