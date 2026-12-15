@@ -13,3 +13,18 @@ Description: Protege a bluetoothd de la corrupcion de memoria que provocan los A
 Author: Simon
 Name: AirPods BT Crash Fix
 
+Package: com.simon.airpodsbtfix
+Version: 1.4.0
+Architecture: iphoneos-arm
+Maintainer: Simon
+Installed-Size: 88
+Filename: debs/com.simon.airpodsbtfix_1.4.0_iphoneos-arm.deb
+Size: 3992
+MD5sum: b73c6e7e4acd038ca79ef56756896467
+SHA1: eb41e32bf77e1147fd6d5c8111351b62fe080b50
+SHA256: 0f1eb27690fe3d020acf256364392935cf53ef72dcf15026b8d4bb0a94a608bd
+Section: Tweaks
+Description: Corrige un error de memoria de bluetoothd en iOS 12 al recibir las capacidades de los AirPods modernos, que hacia que el Bluetooth se apagara al conectarlos.
+Author: Simon
+Name: AirPods BT Crash Fix
+
